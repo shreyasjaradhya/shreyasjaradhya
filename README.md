@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- Circuit-Inspired Header Banner -->
-  <img src="./header.svg" alt="Shreyas Aradhya — Electronics & Communication Engineering | Hardware • FPGA • VLSI • Embedded Systems" width="100%" />
+  <img src="https://raw.githubusercontent.com/shreyasjaradhya/shreyasjaradhya/main/header.svg" alt="Shreyas Aradhya — Electronics & Communication Engineering | Hardware • FPGA • VLSI • Embedded Systems" width="100%" />
 
   <br><br>
 
