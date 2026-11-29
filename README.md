@@ -150,7 +150,7 @@ My technical interests revolve around digital system design, RTL modeling, and h
 
   <br>
 
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shreyasjaradhya&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=22c55e&currStreakLabel=38bdf8" alt="GitHub Streak" width="100%" />
+  <img src="https://github-streak-stats.vercel.app/?user=shreyasjaradhya&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=22c55e&currStreakLabel=38bdf8" alt="GitHub Streak" width="100%" />
 </div>
 
 ---
@@ -158,7 +158,7 @@ My technical interests revolve around digital system design, RTL modeling, and h
 ### Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shreyasjaradhya&theme=tokyo-night&bg_color=0d1117&color=38bdf8&line=22c55e&point=38bdf8&hide_border=true" alt="Contribution Activity Graph" width="100%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=shreyasjaradhya&theme=tokyo-night&bg_color=0d1117&color=38bdf8&line=22c55e&point=38bdf8&hide_border=true" alt="Contribution Activity Graph" width="100%" />
 </div>
 
 ---
@@ -166,7 +166,7 @@ My technical interests revolve around digital system design, RTL modeling, and h
 ### Connect With Me
 
 * 💼 **LinkedIn**: [Shreyas Aradhya](https://www.linkedin.com/in/shreyas-aradhya-0b9592321)
-* 🌐 **Portfolio**: [View Portfolio](https://github.com/shreyasjaradhya/my-portfolio-next)
+* 🌐 **Portfolio**: [shreyas-aradhya.vercel.app](https://shreyas-aradhya.vercel.app)
 * 🐙 **GitHub**: [@shreyasjaradhya](https://github.com/shreyasjaradhya)
 * ✉️ **Email**: [shreyasjaradhya@gmail.com](mailto:shreyasjaradhya@gmail.com)
 
