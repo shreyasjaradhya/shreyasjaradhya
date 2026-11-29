@@ -142,11 +142,11 @@
   <!-- Engineering Domains Specification -->
   <text x="425" y="176" text-anchor="middle" class="text-badges">
     <tspan fill="#38BDF8">Hardware</tspan>
-    <tspan fill="#475569"> &nbsp;|&nbsp; </tspan>
+    <tspan fill="#475569"> &#160;|&#160; </tspan>
     <tspan fill="#F8FAFC">FPGA</tspan>
-    <tspan fill="#475569"> &nbsp;|&nbsp; </tspan>
+    <tspan fill="#475569"> &#160;|&#160; </tspan>
     <tspan fill="#38BDF8">VLSI</tspan>
-    <tspan fill="#475569"> &nbsp;|&nbsp; </tspan>
+    <tspan fill="#475569"> &#160;|&#160; </tspan>
     <tspan fill="#F8FAFC">Embedded Systems</tspan>
   </text>
 </svg>
